@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yuseef Naseer Tailoring Services</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f8f9fa; color:#333; line-height:1.6; }
+    header { background:#0d6efd; color:white; padding:20px; text-align:center; }
+    nav { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; margin-top:10px; }
+    nav a { color:white; text-decoration:none; font-weight:bold; font-size:16px; }
+    section { padding:40px 20px; max-width:1100px; margin:auto; }
+    h1,h2 { margin-top:0; }
+    .services, .portfolio { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:20px; }
+    .card { background:white; padding:20px; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.1); transition:transform 0.2s; }
+    .card:hover { transform:translateY(-5px); }
+    footer { background:#0d6efd; color:white; text-align:center; padding:20px; margin-top:40px; }
+    form { display:flex; flex-direction:column; gap:12px; }
+    input, textarea { padding:12px; border:1px solid #ccc; border-radius:8px; font-size:15px; }
+    button { padding:12px; background:#0d6efd; color:white; border:none; border-radius:8px; cursor:pointer; font-size:16px; font-weight:bold; }
+    button:hover { background:#0b5ed7; }
+    .whatsapp-btn { display:inline-block; background:#25D366; color:white; padding:14px 22px; border-radius:8px; text-decoration:none; font-weight:bold; margin-top:15px; font-size:16px; }
+    .whatsapp-btn:hover { background:#1ebe5d; }
+    .contact-info { margin-top:25px; line-height:1.9; font-size:16px; }
+    .contact-info a { color:#0d6efd; text-decoration:none; }
+    .contact-info a:hover { text-decoration:underline; }
+
+    /* 📱 Mobile optimization */
+    @media (max-width: 600px) {
+      header h1 { font-size:24px; }
+      nav a { font-size:14px; }
+      section { padding:25px 15px; }
+      button, .whatsapp-btn { width:100%; text-align:center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yuseef Naseer Tailoring Services</h1>
+    <p>Custom suits, dresses & quality repairs</p>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Custom Suits & Dresses</h3><p>Made-to-measure garments tailored to your size and style.</p></div>
+      <div class="card"><h3>Alterations & Repairs</h3><p>Quick fixes for zippers, hems, waist adjustments, and more.</p></div>
+      <div class="card"><h3>Traditional Wear</h3><p>Beautifully crafted native attires with perfect finishing.</p></div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Our Work</h2>
+    <div class="portfolio">
+      <div class="card"><img src="https://images.unsplash.com/photo-1588514727390-0d6d0f3f3f7b?q=80&w=600" alt="Suit" style="width:100%; border-radius:8px;"><p>Elegant Suit</p></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1620799139336-3e4b8d2c32e0?q=80&w=600" alt="Dress" style="width:100%; border-radius:8px;"><p>Custom Dress</p></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1593032457865-9c661ef3dc32?q=80&w=600" alt="Traditional Wear" style="width:100%; border-radius:8px;"><p>Traditional Attire</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At Yuseef Naseer Tailoring Services, we believe every outfit should tell a story. 
+       With over 10 years of experience, we specialize in custom suits, dresses, 
+       and traditional wear that bring out your confidence and style. 
+       Our mission is to provide perfect fittings, modern designs, and reliable repairs.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you soon.');">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- WhatsApp Chat Button -->
+    <a class="whatsapp-btn" href="https://wa.me/2347037020597" target="_blank">
+      💬 Chat on WhatsApp
+    </a>
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+      <p><strong>Name:</strong> Yuseef Naseer</p>
+      <p><strong>Address:</strong> Sabon Layi near Republic Hotels</p>
+      <p><strong>Location:</strong> Katsina State, Sabon Layi</p>
+      <p><strong>Email:</strong> <a href="mailto:yusufnasir807@gmail.com">yusufnasir807@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+2349136652889">+234 913 665 2889</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yuseef Naseer Tailoring Services. All rights reserved.</p>
+  </footer>
+</body>
+</html>
